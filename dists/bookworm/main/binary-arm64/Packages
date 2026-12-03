@@ -1,6 +1,6 @@
 Package: libviettelex-core
 Architecture: arm64
-Version: 1.0.37~bookworm1
+Version: 1.0.38~bookworm1
 Multi-Arch: same
 Priority: optional
 Section: utils
@@ -8,12 +8,12 @@ Source: viettelex
 Maintainer: VietTelex Maintainers <maintainers@viettelex.invalid>
 Installed-Size: 5772
 Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.3), libstdc++6 (>= 11)
-Filename: pool/main/v/viettelex/libviettelex-core_1.0.37~bookworm1_arm64.deb
-Size: 1429368
-MD5sum: 2c0b02e800e37980c50d40144ee693c4
-SHA1: f3791b8d9cf1d7c81e27f3fce8e2f725da8fd5fa
-SHA256: afec635d3d426b95dfe9ba0fd5f1769e547914ebc28f1a627a444eeee623cce9
-SHA512: 7156ebf0243c4fbf401d53857e3ed86ef5934a9caf02ba32d978a6a48c224d2800da0716ea4666e859389f26d40bf51a40b1b9ae3218f5868855b10a0777dc34
+Filename: pool/main/v/viettelex/libviettelex-core_1.0.38~bookworm1_arm64.deb
+Size: 1429604
+MD5sum: add2d23855a74e6f17a4a3337aedbcc9
+SHA1: 84ab17977c10b383c64de019370d6bd1778b12e5
+SHA256: 0d6f867dc87f1d3dc51bdbef41553d00c2840c61a315bed81b5102ddcbf99f08
+SHA512: 989a545334cf8473e168c4bedea55155d1e8c566fba516df9c13e0c41efbe3ecba931d047ac298ff753a1935c7da7bceeca7ddbc5e0b28b87f48514451486199
 Homepage: https://ptrinh.github.io/viettelex/
 Description: VietTelex Vietnamese input method - typing engine
  VietTelex types Vietnamese exactly like its macOS version: Telex, Simple
@@ -27,21 +27,21 @@ Description: VietTelex Vietnamese input method - typing engine
 
 Package: viettelex-fcitx5
 Architecture: arm64
-Version: 1.0.37~bookworm1
+Version: 1.0.38~bookworm1
 Priority: optional
 Section: utils
 Source: viettelex
 Maintainer: VietTelex Maintainers <maintainers@viettelex.invalid>
 Installed-Size: 548
-Depends: libc6 (>= 2.34), libfcitx5config6 (>= 5.0.21), libfcitx5core7 (>= 5.0.21), libfcitx5utils2 (>= 5.0.21), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.28.0), libstdc++6 (>= 12), libviettelex-core (= 1.0.37~bookworm1), fcitx5
-Recommends: viettelex-settings, viettelex-text-tools (= 1.0.37~bookworm1), fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt5, fcitx5-frontend-qt6, im-config
+Depends: libc6 (>= 2.34), libfcitx5config6 (>= 5.0.21), libfcitx5core7 (>= 5.0.21), libfcitx5utils2 (>= 5.0.21), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.28.0), libstdc++6 (>= 12), libviettelex-core (= 1.0.38~bookworm1), fcitx5
+Recommends: viettelex-settings, viettelex-text-tools (= 1.0.38~bookworm1), fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt5, fcitx5-frontend-qt6, im-config
 Suggests: fcitx5-config-qt
-Filename: pool/main/v/viettelex/viettelex-fcitx5_1.0.37~bookworm1_arm64.deb
-Size: 184920
-MD5sum: bc09bdd7e9c9634b46241e5173fa143b
-SHA1: 4bcc0e86e6beba6e7e536eae9541effc7591c473
-SHA256: 329b451c4d12634b32767e34d59c93b8fa878082efe9698ecf2a1bb0709ca3d1
-SHA512: 4c07d0acaed92355d55298384d24f6279e1229f845b5354dd4a84cb9da7aaa265ec1c7f3d8867947cef266e685a165e958eee770b0acf383b725f616751e64d9
+Filename: pool/main/v/viettelex/viettelex-fcitx5_1.0.38~bookworm1_arm64.deb
+Size: 184932
+MD5sum: a61ae40f3430e69f437983ef8ae21d21
+SHA1: dc01f8c36b7468846a07346fcc144085e09c77a2
+SHA256: fe2e14b59c8ac36d823d1998f08112a23441cf4fdaf8bbe81f494b0237401235
+SHA512: 6954d641772a8957227be4c5993cc4ef6c5e877751aeece990737558d997a610566d70896e13e7826075da91c88c8158a1b1e18389c6f714795cea9d217986d6
 Homepage: https://ptrinh.github.io/viettelex/
 Description: VietTelex Vietnamese input method - Fcitx5 addon
  VietTelex types Vietnamese exactly like its macOS version: Telex, Simple
@@ -54,20 +54,20 @@ Description: VietTelex Vietnamese input method - Fcitx5 addon
 
 Package: viettelex-ibus
 Architecture: arm64
-Version: 1.0.37~bookworm1
+Version: 1.0.38~bookworm1
 Priority: optional
 Section: utils
 Source: viettelex
 Maintainer: VietTelex Maintainers <maintainers@viettelex.invalid>
 Installed-Size: 481
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.37.3), libibus-1.0-5 (>= 1.5.1), libstdc++6 (>= 12), libviettelex-core (= 1.0.37~bookworm1), ibus
-Recommends: viettelex-settings, viettelex-text-tools (= 1.0.37~bookworm1), ibus-gtk3, ibus-gtk4
-Filename: pool/main/v/viettelex/viettelex-ibus_1.0.37~bookworm1_arm64.deb
-Size: 163372
-MD5sum: 614993b1cf99d5b98732307a6274ef1b
-SHA1: d0cb5ce005130396a97ee0cad2c8927f6adfdf1b
-SHA256: c4914c6d439a95d5bf5dfed4c03d891cdb83602490939db3caad0660fe2f18af
-SHA512: 00e957bae30d929e769b8c91b39e39d255e136e24160ceda0ad6414fe509af6e238771440927600c8850d0e2875339444465682e3412a854d6324127a166845c
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0 (>= 2.37.3), libibus-1.0-5 (>= 1.5.1), libstdc++6 (>= 12), libviettelex-core (= 1.0.38~bookworm1), ibus
+Recommends: viettelex-settings, viettelex-text-tools (= 1.0.38~bookworm1), ibus-gtk3, ibus-gtk4
+Filename: pool/main/v/viettelex/viettelex-ibus_1.0.38~bookworm1_arm64.deb
+Size: 163564
+MD5sum: 4333a8ad9676fb3c91e355e687e3eacb
+SHA1: 401a8a044bea049d28d295df66d6438762dca916
+SHA256: 305675c0b8181b22cbb6240b550b920d7b0e07040d87cfd70982c40f5ad06f83
+SHA512: a1b506bcf64c951397c4f351d0b313cf70bf3b4f864fde71bd708dbdc6c7a16b6e3a6b19b0f631b33bd9422627f20147149dfe1060108ba446069a527d95b58c
 Homepage: https://ptrinh.github.io/viettelex/
 Description: VietTelex Vietnamese input method - IBus engine
  VietTelex types Vietnamese exactly like its macOS version: Telex, Simple
@@ -80,7 +80,7 @@ Description: VietTelex Vietnamese input method - IBus engine
 
 Package: viettelex-settings
 Architecture: all
-Version: 1.0.37~bookworm1
+Version: 1.0.38~bookworm1
 Priority: optional
 Section: utils
 Source: viettelex
@@ -88,12 +88,12 @@ Maintainer: VietTelex Maintainers <maintainers@viettelex.invalid>
 Installed-Size: 393
 Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, adwaita-icon-theme
 Recommends: viettelex-fcitx5 | viettelex-ibus, pkexec | policykit-1
-Filename: pool/main/v/viettelex/viettelex-settings_1.0.37~bookworm1_all.deb
-Size: 139972
-MD5sum: 01bc929805138bf30c89b8e624925766
-SHA1: 6ac230ceaaec45186b4c4f289384f609624daef5
-SHA256: 92866db473953b4ee90bcd94abf315a806f22766ffee2343bd1e1efadee1b6b0
-SHA512: 6699056b824bdc88b9a5d2d3f41cbb2a7d630b9eee7bd719de87aff6e93887da41dd68df4e3ea27fe8f2b7a82c27bcacc5177a934362c22c79c91c636c32ed51
+Filename: pool/main/v/viettelex/viettelex-settings_1.0.38~bookworm1_all.deb
+Size: 140116
+MD5sum: a2cd357b86f8518e22ac21f413795abb
+SHA1: b9b7a19d56d608435588d0b58131c03cd1258474
+SHA256: cc6c5f51c4233eee4537b5c8e402cba24f476cdcf29cdefd1833e303936e0ea7
+SHA512: ec7be2a225b1130d0af461139f6e346e3cf8c9770d4363b89d0ca377f0b3fd63b944f0263adeae909298b87b2216108e0fab2c9c4f58a50c6add30b324552883
 Homepage: https://ptrinh.github.io/viettelex/
 Description: VietTelex Vietnamese input method - settings application
  VietTelex types Vietnamese exactly like its macOS version: Telex, Simple
@@ -108,7 +108,7 @@ Description: VietTelex Vietnamese input method - settings application
 
 Package: viettelex-text-tools
 Architecture: arm64
-Version: 1.0.37~bookworm1
+Version: 1.0.38~bookworm1
 Priority: optional
 Section: utils
 Source: viettelex
@@ -116,12 +116,12 @@ Maintainer: VietTelex Maintainers <maintainers@viettelex.invalid>
 Installed-Size: 15491
 Depends: libc6 (>= 2.35), libgcc-s1 (>= 3.3), libstdc++6 (>= 11)
 Enhances: viettelex-fcitx5, viettelex-ibus
-Filename: pool/main/v/viettelex/viettelex-text-tools_1.0.37~bookworm1_arm64.deb
-Size: 5043164
-MD5sum: 61f5ad2bd0d3efbac6108a6b968aafe4
-SHA1: 856ccc0495d05400c221a06cd1e46fed879ae249
-SHA256: c61587869ce2e36484332ac5d9b324f3634a014e1a1d0c0f678c227d3c61425f
-SHA512: 7317c3c27c934dcc83f958b3517df3e1043604da4c0caa13312f1fb80e1ad2ea90cdb2acf973880414722c1bb95176423a70692086f72669fb9c1ee15e96bc4f
+Filename: pool/main/v/viettelex/viettelex-text-tools_1.0.38~bookworm1_arm64.deb
+Size: 5044696
+MD5sum: 0af6a0e81b22d54b0ba31e471384e029
+SHA1: bac8e40956d2f78bd54788fc9bd8002a4c445c6d
+SHA256: 4dc381e0b45a24803e83329224f5d072b336724d05361e17e5d3a8f54a8c4e5d
+SHA512: bdb40bce9a912111cb3f73c6beef2f33061a5d0f19e53a6db2d62cd47a031bfe796789aa2dd973801a95379ee5d9d8e7f66a4596818e50692d6967b4a89ccc3e
 Homepage: https://ptrinh.github.io/viettelex/
 Description: VietTelex Vietnamese input method - text tools for the selection
  VietTelex types Vietnamese exactly like its macOS version: Telex, Simple
@@ -138,19 +138,19 @@ Description: VietTelex Vietnamese input method - text tools for the selection
 
 Package: viettelex
 Architecture: all
-Version: 1.0.37~bookworm1
+Version: 1.0.38~bookworm1
 Priority: optional
 Section: metapackages
 Maintainer: VietTelex Maintainers <maintainers@viettelex.invalid>
 Installed-Size: 21
-Depends: libviettelex-core (>= 1.0.37~bookworm1), viettelex-settings (= 1.0.37~bookworm1), viettelex-fcitx5 (>= 1.0.37~bookworm1) | viettelex-ibus (>= 1.0.37~bookworm1)
-Recommends: viettelex-text-tools (>= 1.0.37~bookworm1)
-Filename: pool/main/v/viettelex/viettelex_1.0.37~bookworm1_all.deb
-Size: 14228
-MD5sum: 561d499767dd25f4b03627b68b3b0d9a
-SHA1: d28e00f47b8a4c76a36aad2af3b3e3a84992a21d
-SHA256: 159c40e15eceb17f9088dd491ccf64aa545144f4a8d57ee628f4415023431744
-SHA512: 5a140f301856cfc02096aa1f7cb8c341b1a70e7d8712a1722ad7d148b103f60209cdfe0a2ad8601fe03df39e297fafd8efb700a93efb29797d924b5e29bd8449
+Depends: libviettelex-core (>= 1.0.38~bookworm1), viettelex-settings (= 1.0.38~bookworm1), viettelex-fcitx5 (>= 1.0.38~bookworm1) | viettelex-ibus (>= 1.0.38~bookworm1)
+Recommends: viettelex-text-tools (>= 1.0.38~bookworm1)
+Filename: pool/main/v/viettelex/viettelex_1.0.38~bookworm1_all.deb
+Size: 14360
+MD5sum: 2513d0d74418ef63e99406eff1d317e8
+SHA1: ac528832e36319f395c70022b9f80566f6d76841
+SHA256: 5b16bbbfc2e2fe6ee0082744ead309cf37d5dc3399474f3d34e9e6b8dccc6549
+SHA512: 17e32411e3f0f1cc58944ac2ad6e5230415bff7f04d76ea2ed234010d6ff7088b346c526f42ddc56a47855f6048a9be29a45a20a385c71a79cd4cdc021f99743
 Homepage: https://ptrinh.github.io/viettelex/
 Description: Vietnamese input method (Telex, VNI) - full install (metapackage)
  VietTelex types Vietnamese exactly like its macOS version: Telex, Simple
