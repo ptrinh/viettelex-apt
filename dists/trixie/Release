@@ -1,36 +1,36 @@
 Architectures: amd64 arm64
 Codename: trixie
 Components: main
-Date: Fri, 11 Dec 2026 03:49:07 +0000
+Date: Fri, 11 Dec 2026 14:59:10 +0000
 Description: VietTelex Vietnamese input method
 Label: VietTelex
 Origin: VietTelex
 Suite: trixie
 MD5Sum:
- 3c0210c574d17a5673845ed7d90951bd             8450 main/binary-amd64/Packages
- 49f3955cae9bf9e9cd3504ade9e544b8             2935 main/binary-amd64/Packages.gz
+ d430f3ae1aed8486dec0bf18a2dff366             8450 main/binary-amd64/Packages
+ 8cfc592c0de045295c1496546d25ebb2             2928 main/binary-amd64/Packages.gz
  79700e6982d8101787782376f9dc77f4               87 main/binary-amd64/Release
- eba23bd2ce28630f04002d876786870d             8450 main/binary-arm64/Packages
- 95a1205093468aee02faa2137fb67756             2930 main/binary-arm64/Packages.gz
+ f0937bc81826a6546370e4ded1dd0adb             8450 main/binary-arm64/Packages
+ 081d43d9c912ad8841b03c01aa08893f             2931 main/binary-arm64/Packages.gz
  d6e1868d1735fa9f1e0d0baed3c13d22               87 main/binary-arm64/Release
 SHA1:
- dae9e6461c6805a96898b76a60f0054df85b547d             8450 main/binary-amd64/Packages
- 0d69022377c702ce00b94693d9466f4f54780740             2935 main/binary-amd64/Packages.gz
+ fedfc611d1ece4b4bdce7662da96f76c53cddc29             8450 main/binary-amd64/Packages
+ 6c8954cd6850edd640f51692e3628263290d9fc8             2928 main/binary-amd64/Packages.gz
  0ccfce4bc978ab7059b960eaca40b500db467034               87 main/binary-amd64/Release
- 5808a304adb5ce2013c8ee7eccd47d44eb57261c             8450 main/binary-arm64/Packages
- 1eb3a41efbc04215e46118463400b8eb99426eac             2930 main/binary-arm64/Packages.gz
+ 6be6f5a2c00c19267ee42a0be93b207d6c76021c             8450 main/binary-arm64/Packages
+ 405bed0ca3f789f0ac94f4a317f6835b7281015b             2931 main/binary-arm64/Packages.gz
  e3df4551aa6b81790db9d5976fd6682af73271ec               87 main/binary-arm64/Release
 SHA256:
- 83d10ff493d652d02525aaf69915c8629770dad76946dfe6f087d2feee208c4e             8450 main/binary-amd64/Packages
- 10e20cfd31e5722327f16f3e9aa254daac074dfea250ea0ceccb996bc3f79dd2             2935 main/binary-amd64/Packages.gz
+ a007364b6816dcf8324681d2f476b3cca079cd6fccbf279a8b219529b675778b             8450 main/binary-amd64/Packages
+ dacfab4481d8f5466825a241735ebb7bd3655f64c0e9da92d3b2ee899821d178             2928 main/binary-amd64/Packages.gz
  a51ee6b0a066e217bfd0ff8c971926db50ebe8e997b54faaf724df9d4d73f519               87 main/binary-amd64/Release
- 4a09fcd2b18e944df79b583e3f43b40e655a057baa0f7e3e874a8b1d65faf560             8450 main/binary-arm64/Packages
- 665d5762cedcf474f76902f7e026be3b9f06ebbd1ceaecedd6a0ddf91bad804b             2930 main/binary-arm64/Packages.gz
+ 5b26584ee9cdf25b28b4af15b7f312e737e9f819a8cf0f0ac8b5c0d1c526b7ca             8450 main/binary-arm64/Packages
+ eea433741934be8253454e4e54f8a9900a5efcd363343d0613454f322931a0f3             2931 main/binary-arm64/Packages.gz
  0640cf819063554579dad36997a6c7826e0f523dd1e5def88c995a8ae78b60c5               87 main/binary-arm64/Release
 SHA512:
- 8ee06fa684ad4a2139866b7d978a668e5f4fe49de160fffda29af5d1f10e081398cd6438930a4df08d57cbabf327e24872d7fad8d1789b0ad398e0503fddf721             8450 main/binary-amd64/Packages
- 4ea0a61593022bb3a04bd028d3da6dd30d7256aa3a7f9297ce9219b1fdca824bb132754231ac927dce6108a8e345693cb6cacb99864543660eb52fcea10c6628             2935 main/binary-amd64/Packages.gz
+ ab69c2c4c094478c273eac874a30ba1b793448ab54c8f9ef29cc02ead31efbba718ba63db220f334027c570f5f146de39e9305c02913432de3ab6061ea581c36             8450 main/binary-amd64/Packages
+ f49161b4472e717bc9b3d042ce2532667c5ca53cb25a388414b4e21e2f6bb8a3669c7c560877a8d0d973d670ee5508adf6c270d901454fba0bd32e88336bc747             2928 main/binary-amd64/Packages.gz
  cd7e7ff71c96e96c78f8260004c5527acb8a38b3631fad34e427ce944be8ea220ec4aa1faaef714360cdb08ea088584bc523995e072048fca053a7ab9496eb6b               87 main/binary-amd64/Release
- 18fd273c94037dc1f501d7d55640d0e021af3da1f2b56fab51ab01778ad3d1fd5dfa5c1e8706b9e6629de7e8a1ffc4406b71f120d0a2a118de768415054396bb             8450 main/binary-arm64/Packages
- 0e497b670d5222437f0872684749d6e7f88c50b1ac4b65175e9a0138eb75153a09e2cad5cc33147519cd2422e23e2b78467b8662532e15460c7ebd42e4dfed50             2930 main/binary-arm64/Packages.gz
+ 3f40677824c8badf6646907f261110a138871d06f8cfe593fc4645e3c973ce5a5caf896b46a18626126fb9ae5d0fc64ef38674c36635f3fadbc342ccada93757             8450 main/binary-arm64/Packages
+ 7159a0b5f4f1461e1e99a91503d0355d4e924b547d26e4483f38fedc0de4ee13f06ef407c24ac07658652aad1cb30b8a34c477aaf3b1471ed4cfa9111e2c9da0             2931 main/binary-arm64/Packages.gz
  1dd0657c16419681a94991cb5e2b33f6b51c1c50d3c85524ad3c0778fa9b2ceba38a8aa968f96f6311a381ba03585c3bd08d1c9800b2a1b01d67a40a98fecc5f               87 main/binary-arm64/Release

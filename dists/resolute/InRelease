@@ -4,43 +4,43 @@ Hash: SHA512
 Architectures: amd64 arm64
 Codename: resolute
 Components: main
-Date: Fri, 11 Dec 2026 03:49:06 +0000
+Date: Fri, 11 Dec 2026 14:59:09 +0000
 Description: VietTelex Vietnamese input method
 Label: VietTelex
 Origin: VietTelex
 Suite: resolute
 MD5Sum:
- 60cb830c361e9c64374eb9fa9ce11057             8496 main/binary-amd64/Packages
- 0dcfdf665e693f091fd7d2065378d085             2927 main/binary-amd64/Packages.gz
+ 9624a7d74faba6f1395040708d82fb0d             8496 main/binary-amd64/Packages
+ a57184b1c5fd9962eecad80eae303220             2930 main/binary-amd64/Packages.gz
  fe91eda46f6f242680bc77c15a4f5568               89 main/binary-amd64/Release
- 038fde443f916f844504d6da48fa9e21             8496 main/binary-arm64/Packages
- 9691a6e82e8b575008111100140b3637             2932 main/binary-arm64/Packages.gz
+ 309df36cd91135acdee1a9f6842831dd             8496 main/binary-arm64/Packages
+ b8e71a9827b65b627ffa682b5edecdbf             2926 main/binary-arm64/Packages.gz
  5a30b3dbab905d1386439db2640a0338               89 main/binary-arm64/Release
 SHA1:
- a6ff00b2fe6b19e9af7b34cc9d4520b92b6434f6             8496 main/binary-amd64/Packages
- f25bc82fa01a04b22163917e0c994273d07fb8b8             2927 main/binary-amd64/Packages.gz
+ 1109fb9010ed257946f663a82e4740fb5ad8bc45             8496 main/binary-amd64/Packages
+ 3531cbdd4faaabc4f60ea215b4235cc9520f8742             2930 main/binary-amd64/Packages.gz
  bf0c7704209c29ba48e3ea9078b78eb9b57cc007               89 main/binary-amd64/Release
- 034067c3096894492826219c41655a95076ed6f3             8496 main/binary-arm64/Packages
- dd5f274a4f74036087b2d8c24f578499c6e9e6ea             2932 main/binary-arm64/Packages.gz
+ 85cd6a608e3bc204e203e9436849a32c6865e4c7             8496 main/binary-arm64/Packages
+ 4dcbcf80e0405a51224bfa3e749a1db5c94ed9e4             2926 main/binary-arm64/Packages.gz
  6b6bf9165ce6ad84019c548099ac45befce27b7d               89 main/binary-arm64/Release
 SHA256:
- afd7719b87e9d6baf2e1e4c2faea3c0a647f07f5e485611f6f40decb82e8d2aa             8496 main/binary-amd64/Packages
- 97c71eaf9dccad5a8ca42d8037612d9f19c9c017fc3ebb317b525ff7d6bf5507             2927 main/binary-amd64/Packages.gz
+ c679cb72bc6c679f3bd41730a9c9a7f16e4fb7ba329f20615b1ea803fec842c8             8496 main/binary-amd64/Packages
+ 2a8a647c15061aec7f191bda5657b030eaa3f8a5792a8cedb97bf114d8afac5d             2930 main/binary-amd64/Packages.gz
  71c1a4454c3495da405542db7dbc2b05cfb53a0a65aabf43f82897cdfcb3890b               89 main/binary-amd64/Release
- eaa9595d6c36f2d6b7df23616d7496891bfaa64b590ae098dcec94ae069d8da5             8496 main/binary-arm64/Packages
- eabca3efd5a59d42556169be7dcf1ccaa8a31192f011a0ca65ec055151b9a74e             2932 main/binary-arm64/Packages.gz
+ 5b143bda1f57d639067a8bc59f3f26b7ec722c293cfc520a1e66cc650710dc40             8496 main/binary-arm64/Packages
+ 5d09bd7de1600ab2a0509a32a09a0d9d2626e93617d1f92982bcb3fcd214a44d             2926 main/binary-arm64/Packages.gz
  8fb06fd0cbe9425068e5d7dd752378cab5269c8869eecf28e7cfa7d3404ac602               89 main/binary-arm64/Release
 SHA512:
- a8faa88e1c314ed3039eb2e7fd85c52d92ff3c96df4ebe447efaf5cd572e6db1de276ccddf120a8d22985be7ce900b6f21cccbec3404f1fb2bb25eb8842a1bc8             8496 main/binary-amd64/Packages
- bb768b95b457fb0486d0d0ebe99272feacd27b4ab92f6b2e8d942eab7598f372876a014e8d4aed98421ae5b891b98983be86415ca2d334e37d5e4e6b435ca669             2927 main/binary-amd64/Packages.gz
+ f9dba9c10facf1c61db9f5ab85f288a745cb00465e163408081ba134e32af416a1ee6a9e212bd0ba4bbd1443891c3adeb99126a051501d15afc9a9d4eb334fc7             8496 main/binary-amd64/Packages
+ a1e222e5c85ddbe7b3deaa4e7ac6325ced5e48794c99f8f0ff9b63baf4e54a511a80747e16b3722b831c0ca220178a254e8b9c3d3001b1f99d09e1e1d315cb3f             2930 main/binary-amd64/Packages.gz
  fd95176b6e5e1defc80b4918c694affc613bd65eefb0246d4fcf6ae3f9cbc6661a54ff44f157ec1f6c47b21eefe1ac80416e6e42d5d8276a82f2e5c73bc5e963               89 main/binary-amd64/Release
- 14885991b1197fde6958ce498e03ab040c47a9c8a92e5ece6c8ef38931725d8c7b176db2fb3f3af2bd1da05511792b7b78da83bfdf94c4709a569ea4d0e960af             8496 main/binary-arm64/Packages
- 8cc76fb6fc141fed3c80347053dfab1c2a81e9169fb0ae4fbe4d1a13fa4fedc55f0d1f4598d4c140f33e95ea7a83c57f06c0e05c4a249e16e00cc86f495c4726             2932 main/binary-arm64/Packages.gz
+ e0a9cc556fa70a4f9509cd665ca979168fe0820ee1d61ad2c0193a3aa317509f4b278e3d032a856b8310361e3813f7afb335bad7a250e1a301748a859bab323d             8496 main/binary-arm64/Packages
+ dfa44a3af2cfe9620f90a2a4bad0364c2d90ac944b761db3f87a676611d14e372edf70ae232a3cad2fe403add8ad28c88659f979e68451dc39fe55d08f430553             2926 main/binary-arm64/Packages.gz
  bc5245d0f5a5bdf9ef09c2daafa2852a2a2eae3fa2fd8fa52d7621fede80ff2aaafa2742e415bb28462299cdf91a23f5020bb4ae2e1baef1ad3e1f8d4218a1de               89 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQRDreI2vMQ5ALjxRrT1fIhQVRSZkAUCaxtyswAKCRD1fIhQVRSZ
-kEwVAP9OJ34w5tiMAciv7xUlc379jWHKpYDu59rR61v5EHvBBwEAgg7awM1OZZvB
-wnRgShrY41hCyPpRaaPGg2jFSSuScws=
-=DE2U
+iHUEARYKAB0WIQRDreI2vMQ5ALjxRrT1fIhQVRSZkAUCaxwPvgAKCRD1fIhQVRSZ
+kPxLAP4unpQdDyLfpdJSOyRITkyVMBtgSccfxADsOuBZsI8X5QD+IiefiWEiy9WY
+5Tue48WW/rcI6+ogKPaPdD6+d7cPqgE=
+=K5d7
 -----END PGP SIGNATURE-----
