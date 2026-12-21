@@ -1,6 +1,6 @@
 Package: libviettelex-core
 Architecture: arm64
-Version: 1.0.43~trixie1
+Version: 1.0.44~trixie1
 Multi-Arch: same
 Priority: optional
 Section: utils
@@ -8,12 +8,12 @@ Source: viettelex
 Maintainer: VietTelex Maintainers <maintainers@viettelex.invalid>
 Installed-Size: 5761
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3), libstdc++6 (>= 11)
-Filename: pool/main/v/viettelex/libviettelex-core_1.0.43~trixie1_arm64.deb
-Size: 1422072
-MD5sum: 495612d1fccf36ceb2646f6daa466029
-SHA1: bcef33eefbff9ba998be5b76e460ec9062e9c59b
-SHA256: 4496ebfda1df6aea14ee2f4c708f553b318e5748da4c005d6cd55dfe3764623a
-SHA512: 95467e6ee6352a7c702c3f1547b2414db557d50248ae04a2f1a4c70e7fa30b1c0fdae2142f6f4467f18a274043459186a397eab74528a3cb2450799265e33694
+Filename: pool/main/v/viettelex/libviettelex-core_1.0.44~trixie1_arm64.deb
+Size: 1422964
+MD5sum: dee8506f69a945deb02db83c1dbe0229
+SHA1: 59748f433ea0597136fdefc39f8366de691e546c
+SHA256: 579733915eab9b85f7fbc3a73e16c55deb9b1a7f52d7ff3f320fa98b5058682f
+SHA512: 4ac3418331a19dccaa6aaa5425382e9da4d51273161afee61c92b4cb034ae3baa7ae4c7b0634d519bf6768f9b5f257c2015d42bb27679c609c0c4c6e0ae1e182
 Homepage: https://viettelex.com/
 Description: VietTelex Vietnamese input method - typing engine
  VietTelex types Vietnamese exactly like its macOS version: Telex, Simple
@@ -27,21 +27,21 @@ Description: VietTelex Vietnamese input method - typing engine
 
 Package: viettelex-fcitx5
 Architecture: arm64
-Version: 1.0.43~trixie1
+Version: 1.0.44~trixie1
 Priority: optional
 Section: utils
 Source: viettelex
 Maintainer: VietTelex Maintainers <maintainers@viettelex.invalid>
 Installed-Size: 601
-Depends: libc6 (>= 2.38), libfcitx5config6 (>= 5.1.12), libfcitx5core7 (>= 5.1.12), libfcitx5utils2 (>= 5.1.12), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.28.0), libstdc++6 (>= 13.1), libviettelex-core (= 1.0.43~trixie1), fcitx5
-Recommends: viettelex-settings, viettelex-text-tools (= 1.0.43~trixie1), fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt5, fcitx5-frontend-qt6, im-config
+Depends: libc6 (>= 2.38), libfcitx5config6 (>= 5.1.12), libfcitx5core7 (>= 5.1.12), libfcitx5utils2 (>= 5.1.12), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.28.0), libstdc++6 (>= 13.1), libviettelex-core (= 1.0.44~trixie1), fcitx5
+Recommends: viettelex-settings, viettelex-text-tools (= 1.0.44~trixie1), fcitx5-frontend-gtk3, fcitx5-frontend-gtk4, fcitx5-frontend-qt5, fcitx5-frontend-qt6, im-config
 Suggests: fcitx5-config-qt
-Filename: pool/main/v/viettelex/viettelex-fcitx5_1.0.43~trixie1_arm64.deb
-Size: 182776
-MD5sum: 622c9c8a6a5a0d498eb5fdf67cc5870a
-SHA1: b096c6e7a1cac875fa2781a16a71e1c7183efbdd
-SHA256: 5bd28e740c1284eac1c214f3123cc9a6617885042e1de71ca9ac17e11091d816
-SHA512: 6fbfb39c98888d5b72bd5d1071ead7b49012101f1b6a9996d3a473d8f41ab445fe3df46a12d6c466f5d58b58dae22f71b042083d4d086d68698f57722c97cad2
+Filename: pool/main/v/viettelex/viettelex-fcitx5_1.0.44~trixie1_arm64.deb
+Size: 183332
+MD5sum: 803d8deb7ab17b061c101968583ef22c
+SHA1: 03f0313acb995ef529922354287b31a0cf6c6a66
+SHA256: 1e43d3cc650addc423c6b1aedd9c00c1bb598a6f37dd2d8b9d1cf86649c14be2
+SHA512: b020e7524666932c0e2cc75893bfb96a422b6b8f3122a254861e6c92fde986fa1b2dd536df3a3ea0490a160d6fbf009736a02180c65f30158371f6e9d0ce1942
 Homepage: https://viettelex.com/
 Description: VietTelex Vietnamese input method - Fcitx5 addon
  VietTelex types Vietnamese exactly like its macOS version: Telex, Simple
@@ -54,20 +54,20 @@ Description: VietTelex Vietnamese input method - Fcitx5 addon
 
 Package: viettelex-ibus
 Architecture: arm64
-Version: 1.0.43~trixie1
+Version: 1.0.44~trixie1
 Priority: optional
 Section: utils
 Source: viettelex
 Maintainer: VietTelex Maintainers <maintainers@viettelex.invalid>
-Installed-Size: 470
-Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libibus-1.0-5 (>= 1.5.1), libstdc++6 (>= 12), libviettelex-core (= 1.0.43~trixie1), ibus
-Recommends: viettelex-settings, viettelex-text-tools (= 1.0.43~trixie1), ibus-gtk3, ibus-gtk4
-Filename: pool/main/v/viettelex/viettelex-ibus_1.0.43~trixie1_arm64.deb
-Size: 162020
-MD5sum: 328cbb1bcfbf5e41cd145cfb794b76d9
-SHA1: 17945dbbf82321dbad77eaddde52e2540ddcbad0
-SHA256: 361dc03643acb56f5178b75d9bacc0567bb7553f47de9ac64a762a06e03b8978
-SHA512: b8f1390b29fca4825613a42f3c91ee750c3559443b0bd40c25b4ba99e2bc71a3c20dee6bbd7d5078b89a1064b09e2b7b1e53c952470a694265e4a25629cd73f2
+Installed-Size: 534
+Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libibus-1.0-5 (>= 1.5.1), libstdc++6 (>= 12), libviettelex-core (= 1.0.44~trixie1), ibus
+Recommends: viettelex-settings, viettelex-text-tools (= 1.0.44~trixie1), ibus-gtk3, ibus-gtk4
+Filename: pool/main/v/viettelex/viettelex-ibus_1.0.44~trixie1_arm64.deb
+Size: 163380
+MD5sum: 3dc6e18d13189b66a72a0d09e4abac5a
+SHA1: c5ca6aaf4f75cc99c36380e7b87369c6d2df13b7
+SHA256: 9ac7dc53f7d5617afeb52d5e5cdb414c27e31bba599ebb8194cd8904087c8b40
+SHA512: 5b1ff459a11ee4e66af278c3b3abb35d3a59ae1262a7b8e3d6b7c1ddb44f657f99b1ada1c8c3998439520e5a9255a9b43d5502d198f54a7f33ade5a0782374c9
 Homepage: https://viettelex.com/
 Description: VietTelex Vietnamese input method - IBus engine
  VietTelex types Vietnamese exactly like its macOS version: Telex, Simple
@@ -80,7 +80,7 @@ Description: VietTelex Vietnamese input method - IBus engine
 
 Package: viettelex-settings
 Architecture: all
-Version: 1.0.43~trixie1
+Version: 1.0.44~trixie1
 Priority: optional
 Section: utils
 Source: viettelex
@@ -88,12 +88,12 @@ Maintainer: VietTelex Maintainers <maintainers@viettelex.invalid>
 Installed-Size: 384
 Depends: python3 (>= 3.10), python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1, adwaita-icon-theme
 Recommends: viettelex-fcitx5 | viettelex-ibus, pkexec | policykit-1
-Filename: pool/main/v/viettelex/viettelex-settings_1.0.43~trixie1_all.deb
-Size: 129512
-MD5sum: 5978ec00229ad6327b2e2f2f18bc9dc9
-SHA1: 9ee6288019919753561a9de0363484b690d9a41b
-SHA256: dcdd1a646c7431c2936b07dacacb782402d7f9660558d8815b8bbf7a84e5fdf2
-SHA512: bece8e672a20b7bab6aed5978cba9b76908393d5aad49f95b50b526689970af7a5352fe463800433e96eb6b0c1fecb89260f96e7108a1c385da5de39ecfeb520
+Filename: pool/main/v/viettelex/viettelex-settings_1.0.44~trixie1_all.deb
+Size: 129756
+MD5sum: 60b2836f34f741b404d9539cec76cf8c
+SHA1: 1b9b03adb5c3b6eb43c41e06ca29a32aa008a62a
+SHA256: ce9db096d9c568ad9e1ae5f24e6fd9d1c713ce074243b5a8a52ea8982ae7dbf9
+SHA512: a639b727b7607435d0ffa12537007ce79fd2bc6b10f2ab0c66de763c5face6d1b352bdf4cf516cffac1758dacd304dd98767131f277ef9832f4d027a21e9be95
 Homepage: https://viettelex.com/
 Description: VietTelex Vietnamese input method - settings application
  VietTelex types Vietnamese exactly like its macOS version: Telex, Simple
@@ -108,7 +108,7 @@ Description: VietTelex Vietnamese input method - settings application
 
 Package: viettelex-text-tools
 Architecture: arm64
-Version: 1.0.43~trixie1
+Version: 1.0.44~trixie1
 Priority: optional
 Section: utils
 Source: viettelex
@@ -116,12 +116,12 @@ Maintainer: VietTelex Maintainers <maintainers@viettelex.invalid>
 Installed-Size: 15544
 Depends: libc6 (>= 2.38), libgcc-s1 (>= 3.3), libstdc++6 (>= 11)
 Enhances: viettelex-fcitx5, viettelex-ibus
-Filename: pool/main/v/viettelex/viettelex-text-tools_1.0.43~trixie1_arm64.deb
-Size: 5044540
-MD5sum: 35a8569ee8d995556fb3c24d622cf313
-SHA1: db32535930dfa28a9c369fcdf37d0f53629a8c6e
-SHA256: 4ad0d052452319eafbe03c670e666aaa9f408c1564cfbd189b7522b76c1ac983
-SHA512: a7afc3c933dddba8cd71b3ea6581e79bfa08959b8a8d858487b697bd73131ee1f6d48669ac7d8e82fd4ed1bcdc9249e0621a488403553599b0fbe1f6bfcf1b3e
+Filename: pool/main/v/viettelex/viettelex-text-tools_1.0.44~trixie1_arm64.deb
+Size: 5043380
+MD5sum: 306e25e6b5e43e311e095cbde3887054
+SHA1: 3119887d147e84cf6467e19a547ae3e3afbf6e5e
+SHA256: 3a26e8e50f1457ba64c329fd6f2d1ebd809020b945eb8e7e90e8361b280efa87
+SHA512: c91c3dd13751834fdde1cd5f37884da6b477cb7105f90070cab3b5536a31048237e76db44dfbe727da64932125fe27e9f60f44b455313ef0594a9691a8cbc47d
 Homepage: https://viettelex.com/
 Description: VietTelex Vietnamese input method - text tools for the selection
  VietTelex types Vietnamese exactly like its macOS version: Telex, Simple
@@ -138,19 +138,19 @@ Description: VietTelex Vietnamese input method - text tools for the selection
 
 Package: viettelex
 Architecture: all
-Version: 1.0.43~trixie1
+Version: 1.0.44~trixie1
 Priority: optional
 Section: metapackages
 Maintainer: VietTelex Maintainers <maintainers@viettelex.invalid>
 Installed-Size: 10
-Depends: libviettelex-core (>= 1.0.43~trixie1), viettelex-settings (= 1.0.43~trixie1), viettelex-fcitx5 (>= 1.0.43~trixie1) | viettelex-ibus (>= 1.0.43~trixie1)
-Recommends: viettelex-text-tools (>= 1.0.43~trixie1)
-Filename: pool/main/v/viettelex/viettelex_1.0.43~trixie1_all.deb
-Size: 3072
-MD5sum: 44f7acda2ee2c06ad41f01c294d68b6b
-SHA1: 88a760873852013f7a4758428cc89a97c62f86d5
-SHA256: 512b2c6633cb610ab685c64c05ab7ad8679826e76d5a9098847f99db2d16b97e
-SHA512: 381a343c7dfead57beffe2223340587f87578c5499ce87f6f9ea3a75a4eb4c6a42c205947e4088e4abf4c8e8f3be86ca5bdab50e78fbc54c3f48886beac66499
+Depends: libviettelex-core (>= 1.0.44~trixie1), viettelex-settings (= 1.0.44~trixie1), viettelex-fcitx5 (>= 1.0.44~trixie1) | viettelex-ibus (>= 1.0.44~trixie1)
+Recommends: viettelex-text-tools (>= 1.0.44~trixie1)
+Filename: pool/main/v/viettelex/viettelex_1.0.44~trixie1_all.deb
+Size: 3344
+MD5sum: b497c436c24348b30ddc4779607f37fd
+SHA1: eddb90c71c34853d610a52ac801fd124dc4f2843
+SHA256: 3b338aac05a5c34cb2dcabc9ee6406a97a479a49fa0a96457aadaed55e5fd469
+SHA512: 68d59a213f447a03f5dab50fccdc20143b3bff0c72fcb85630f7c2ae1b2dfda66fa7f4cbf828f900db1560e714591462361ebccfa08ee395669e9da123055530
 Homepage: https://viettelex.com/
 Description: Vietnamese input method (Telex, VNI) - full install (metapackage)
  VietTelex types Vietnamese exactly like its macOS version: Telex, Simple
